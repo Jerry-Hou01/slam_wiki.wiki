@@ -59,3 +59,4 @@ roscore
 ... logging to /home/yourname/.ros/log/...
 started core service [/rosout]
 
+
