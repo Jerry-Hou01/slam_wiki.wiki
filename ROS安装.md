@@ -16,9 +16,9 @@ Release:        20.04
 Codename:       focal
 ```
 ## ✅ 2. 删除旧的 ROS 源配置
-
+```
 sudo rm -f /etc/apt/sources.list.d/ros-latest.list
-
+```
 
 ## ✅ 3. 添加清华 ROS 镜像源
 
