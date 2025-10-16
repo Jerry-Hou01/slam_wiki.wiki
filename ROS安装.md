@@ -44,8 +44,7 @@ Hit:1 https://mirrors.tuna.tsinghua.edu.cn/ros/ubuntu focal InRelease
 ```
 ## ✅ 6. 安装 ROS Noetic 完整桌面版
 ```
-echo "source /opt/ros/noetic/setup.bash" >> ~/.bashrc
-source ~/.bashrc
+sudo apt install ros-noetic-desktop-full -y
 ```
 ## ✅ 7. 配置环境变量
 ```
