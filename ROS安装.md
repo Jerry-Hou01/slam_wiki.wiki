@@ -57,5 +57,12 @@ roscore
 输出如下内容代表安装成功 🎉：
 ... logging to /home/yourname/.ros/log/...
 started core service [/rosout]
+
+再打开新的终端执行命令
+rosrun turtlesim turtlesim_node
+
+看到如下小乌龟的界面
 ```
+<img width="499" height="541" alt="image" src="https://github.com/user-attachments/assets/c10b592e-6ee6-4d31-80c5-a08279eff71d" />
+
 
