@@ -6,7 +6,7 @@
 ---
 
 ## ✅ 1. 检查系统版本
-
+```
 lsb_release -a
 
 输出为
@@ -14,7 +14,7 @@ Distributor ID: Ubuntu
 Description:    Ubuntu 20.04.6 LTS
 Release:        20.04
 Codename:       focal
-
+```
 ## ✅ 2. 删除旧的 ROS 源配置
 
 sudo rm -f /etc/apt/sources.list.d/ros-latest.list
