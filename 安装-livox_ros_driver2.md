@@ -14,7 +14,9 @@ cp ~/ros-project/ros2_ws/src/livox_ros_driver2/package_ROS2.xml ~/ros-project/ro
 ```
 
 ## 4.workspace 路径
+```
 cd ~/nz-ros-project/ros2_ws
+```
 
 ## 5.构建 workspace
 ```
