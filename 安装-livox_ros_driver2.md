@@ -29,4 +29,6 @@ source devel/setup.bash
 ```
 
 # 写入 ~/.bashrc，避免重复
+```
 echo "source  ~/ros-project/ros2_ws/devel/setup.bash" >> ~/.bashrc
+```
