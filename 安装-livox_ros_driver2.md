@@ -23,12 +23,27 @@ cd ~/nz-ros-project/ros2_ws
 catkin_make
 ```
 
-# source 安装文件
+## 6.source 安装文件
 ```
 source devel/setup.bash
 ```
 
-# 写入 ~/.bashrc，避免重复
+## 7.写入 ~/.bashrc，避免重复
 ```
 echo "source  ~/ros-project/ros2_ws/devel/setup.bash" >> ~/.bashrc
 ```
+
+## 8.修改配置文件
+```
+进入配置文件目录
+cd ~/ros-project/ros_ws/src/livox_ros_driver2/config 
+
+vim MID360_config
+``` 
+<img width="664" height="741" alt="image" src="https://github.com/user-attachments/assets/a49a627a-71f7-495a-a741-13819cf1430c" />
+
+## 9.测试
+```
+roslaunch livox_ros_driver2 rviz_MID360.launch
+```
+<img width="1621" height="760" alt="image" src="https://github.com/user-attachments/assets/ddd3f532-ed7f-4608-8c4d-90d8aadc1cab" />
