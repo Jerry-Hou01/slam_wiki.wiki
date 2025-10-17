@@ -47,3 +47,4 @@ vim MID360_config
 roslaunch livox_ros_driver2 rviz_MID360.launch
 ```
 <img width="1621" height="760" alt="image" src="https://github.com/user-attachments/assets/ddd3f532-ed7f-4608-8c4d-90d8aadc1cab" />
+
