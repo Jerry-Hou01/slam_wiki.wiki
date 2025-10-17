@@ -20,7 +20,8 @@ cd ~/nz-ros-project/ros2_ws
 
 ## 5.构建 workspace
 ```
-catkin_make
+source /opt/ros/noetic/setup.sh
+./build.sh ROS1
 ```
 
 ## 6.source 安装文件
