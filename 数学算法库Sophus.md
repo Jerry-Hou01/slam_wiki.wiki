@@ -4,6 +4,7 @@ windows
 git clone https://github.com/strasdat/Sophus.git
 然后上传到linux上
 sudo chown -R jerry:jerry Sophus
+sudo chmod -R 775 Sophus
 ```
 ## 2.修改文件
 ```
