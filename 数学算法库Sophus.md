@@ -30,3 +30,5 @@ sudo make install
 ```
 
 <img width="783" height="374" alt="image" src="https://github.com/user-attachments/assets/b03baca6-a3fd-4fd5-a7f6-4325e466a1bc" />
+修改后
+<img width="705" height="379" alt="image" src="https://github.com/user-attachments/assets/28f0bf58-68e2-4519-a9f0-b939c093d13e" />
