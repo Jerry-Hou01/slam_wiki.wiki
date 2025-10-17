@@ -1,19 +1,32 @@
 ## 1.下载Sophus算法包
 ```
-https://github.com/strasdat/Sophus/tree/1.22.10
+windows
+git clone https://github.com/strasdat/Sophus.git
+然后上传到linux上
 ```
-## 2.解压 livox_ros_driver2.zip 到 src 目录
-unzip -o Sophus.zip -d ~/nz-ros-project
+## 2.修改文件
+```
+/Sophus/sophus目录下so2.cpp文件
+修改文件：
+SO2::SO2()
+{
+  unit_complex_.real() = 1.;
+  unit_complex_.imag() = 0.;
+}
+修改为
+SO2::SO2()
+{
+  unit_complex_.real(1.);
+  unit_complex_.imag(0.);
+}
+```
 
-## 3.进入目录
+## 3.编译
 ```
-cd ~/nz-ros-project/Sophus
-mkdir -p build
-cd build
-```
-## 4.
-```
-cmake ..
+git checkout a621ff
+mkdir build && cd build && cmake ..
 make
 sudo make install
 ```
+
+<img width="783" height="374" alt="image" src="https://github.com/user-attachments/assets/b03baca6-a3fd-4fd5-a7f6-4325e466a1bc" />
