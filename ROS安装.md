@@ -30,10 +30,6 @@ sudo sh -c 'echo "deb https://mirrors.tuna.tsinghua.edu.cn/ros/ubuntu focal main
 sudo apt install curl -y
 curl -sSL https://mirrors.tuna.tsinghua.edu.cn/rosdistro/ros.key | sudo apt-key add -
 
-方式 2：使用新方式（推荐，apt-key 已被废弃）
-sudo mkdir -p /etc/apt/keyrings
-curl -sSL https://mirrors.tuna.tsinghua.edu.cn/rosdistro/ros.key | sudo tee /etc/apt/keyrings/ros.asc > /dev/null
-echo "deb [signed-by=/etc/apt/keyrings/ros.asc] https://mirrors.tuna.tsinghua.edu.cn/ros/ubuntu focal main" | sudo tee /etc/apt/sources.list.d/ros-latest.list > /dev/null
 ```
 ## ✅ 5. 更新软件包索引
 ```
